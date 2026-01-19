@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart Hostel Room Allocation System</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>Smart Hostel Room Allocation System</h1>
+</header>
+
+<section class="section">
+
+<div class="firstPart">
+    <h2>Add New Room</h2>
+    <input type="number" id="rNo" placeholder="Room Number">
+    <input type="number" id="rCap" placeholder="Room Capacity">
+
+    <label><input type="checkbox" id="rAC"> AC Available</label>
+    <label><input type="checkbox" id="rWash"> Attached Washroom</label>
+
+    <button onclick="createRoom()">Save Room</button>
+</div>
+
+<div class="firstPart">
+    <h2>Allocate Room</h2>
+    <input type="number" id="stuCount" placeholder="Number of Students">
+
+    <label><input type="checkbox" id="reqAC"> Need AC</label>
+    <label><input type="checkbox" id="reqWash"> Need Washroom</label>
+
+    <button onclick="findRoom()">Allocate</button>
+
+    <div id="result"></div>
+</div>
+
+</section>
+
+<section>
+    <h2 class="items">Available Rooms</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Room</th>
+                <th>Capacity</th>
+                <th>AC</th>
+                <th>Washroom</th>
+            </tr>
+        </thead>
+        <tbody id="roomList"></tbody>
+    </table>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
